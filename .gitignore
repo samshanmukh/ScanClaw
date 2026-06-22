@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.venv/
+venv/
+
+# Scanclaw runtime state (never commit quarantined data or logs)
+.scanclaw/
+quarantine/
+*.scanclaw.log
+demo/inbox/
+demo/quarantine/
+demo/.scanclaw/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

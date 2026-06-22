@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scanclaw"
+version = "0.1.0"
+description = "Local AI compliance gatekeeper — inspects every file the instant it lands, detecting exposed sensitive data entirely on-device with zero cloud dependency."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Scanclaw" }]
+keywords = ["dlp", "compliance", "pii", "local-llm", "ollama", "openclaw", "gdpr"]
+dependencies = []
+
+[project.optional-dependencies]
+# Core runs on the standard library alone. These unlock extra file formats
+# and event-driven watching, but Scanclaw degrades gracefully without them.
+xlsx = ["openpyxl>=3.1"]
+watch = ["watchdog>=3.0"]
+all = ["openpyxl>=3.1", "watchdog>=3.0"]
+
+[project.scripts]
+scanclaw = "scanclaw.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scanclaw*"]
