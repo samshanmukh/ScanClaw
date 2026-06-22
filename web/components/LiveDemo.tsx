@@ -128,8 +128,8 @@ export default function LiveDemo() {
             drop the file · watch it get caught · it is quarantined
           </p>
           <p className="mt-2 text-xs text-faint">
-            Runs the real <code className="text-accent">scanclaw</code> CLI on your
-            machine — nothing is sent anywhere.
+            Runs Scanclaw&apos;s detection engine in-process — your file is scanned
+            on the spot, never sent to a third party.
           </p>
         </Reveal>
 
